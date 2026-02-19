@@ -1,0 +1,47 @@
+# Django
+staticfiles/
+db.sqlite3
+*.pyc
+__pycache__/
+*.log
+
+# Migrations (optional - some projects commit these)
+# migrations/
+# menteeinfo/migrations/
+# pmep/migrations/
+
+# Environment variables (contains sensitive keys)
+.env
+.env.local
+.env.*
+
+# Sensitive data files
+mentorsData/*.csv
+*.csv
+
+# Database files
+*.sqlite3
+*.db
+
+# Python virtual environments
+venv/
+env/
+ENV/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# Backup
+../Backup/
